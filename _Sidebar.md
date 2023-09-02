@@ -1,0 +1,2 @@
+* Home
+* Technologies and Languages
