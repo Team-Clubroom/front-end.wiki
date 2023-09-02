@@ -1,1 +1,1 @@
-Welcome to the front-end wiki!
+Welcome to the front-end wiki! Document technologies, APIs, standardizations, designs, and more here.
