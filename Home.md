@@ -14,4 +14,4 @@
 | [Architecture & Database](https://github.com/Team-Clubroom/front-end/wiki/Architecture-&-Database)                     | Documents related to software architecture and database design |
 | [Code Review Process](https://github.com/Team-Clubroom/front-end/wiki/Code-Review-Process) | Documents related to code review process, definition of ready/done |
 | [Sprint Metrics](https://github.com/Team-Clubroom/front-end/wiki/Sprint-Metrics) | Documents release to each Sprint delivery metrics |
-| [Release and Deployment](./08-release-and-deployment) | Documents related to release and deployment                  |
+| [Release & Deployment](https://github.com/Team-Clubroom/front-end/wiki/Release-&-Deployment) | Documents related to release and deployment                  |
