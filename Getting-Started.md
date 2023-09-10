@@ -1,4 +1,4 @@
-# Onboarding
+# Getting Started
 
 ## Things needed to work on project
 | Doc            | Overview             |
