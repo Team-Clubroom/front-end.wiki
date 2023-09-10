@@ -8,7 +8,7 @@ Make sure you have configured your user with Git. This information will be used 
 
 ```
 git config --global user.name "Your Fullname"
-git config --global user.email "Your Xebia Email"
+git config --global user.email "Your Email used with Github"
 ```
 
 Windows users should use Git bash for better command-line experience.
