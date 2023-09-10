@@ -9,7 +9,7 @@
 | Topic                                                 | Description                                                  |
 | ----------------------------------------------------- | ------------------------------------------------------------ |
 | [Team](https://github.com/Team-Clubroom/front-end/wiki/Team) | Information related to the development team. |
-| [Getting Started](https://github.com/Team-Clubroom/front-end/wiki/Onboarding) | Information related to getting started developing on the project. |
+| [Getting Started](https://github.com/Team-Clubroom/front-end/wiki/Getting-Started) | Information related to getting started developing on the project. |
 | [Development Process](https://github.com/Team-Clubroom/front-end/wiki/Development-Process) | Information related to software development process. |
 | [Architecture & Database](https://github.com/Team-Clubroom/front-end/wiki/Architecture-&-Database)                     | Information related to software architecture and database design. |
 | [Code Review Process](https://github.com/Team-Clubroom/front-end/wiki/Code-Review-Process) | Information related to code review process, definition of ready/done. |
