@@ -4,5 +4,5 @@
 * [Development Process](https://github.com/Team-Clubroom/front-end/wiki/Development-Process)
 * [Architecture & Database](https://github.com/Team-Clubroom/front-end/wiki/Architecture-&-Database)
 * [Code Review Process](https://github.com/Team-Clubroom/front-end/wiki/Code-Review-Process)
-* [Sprint Metrics](https://github.com/Team-Clubroom/front-end/wiki/Sprint-Metrics)
+* [Standards](https://github.com/Team-Clubroom/front-end/wiki/Sprint-Metrics)
 * [Release & Deployment](https://github.com/Team-Clubroom/front-end/wiki/Release-&-Deployment)
