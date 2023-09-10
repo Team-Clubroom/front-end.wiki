@@ -1,1 +1,2 @@
 * [Tools](https://github.com/Team-Clubroom/front-end/wiki/Onboarding-%E2%80%90-Tools#capstone-project-tools)
+* [Development Setup](https://github.com/Team-Clubroom/front-end/wiki/Onboarding-%E2%80%90-Development-Setup)
