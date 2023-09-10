@@ -8,7 +8,7 @@
 
 | Topic                                                 | Description                                                  |
 | ----------------------------------------------------- | ------------------------------------------------------------ |
-| [Team](./01-team)                                     | Documents related to team structure                          |
+| [Team](https://github.com/Team-Clubroom/front-end/wiki/Team)                                     | Documents related to team structure                          |
 | [Onboarding](https://github.com/Team-Clubroom/front-end/wiki/Onboarding)                         | Documents related to new developer onboarding                |
 | [Development Process](./03-development-process)       | Documents related to software development process            |
 | [Architecture](./04-architecture)                     | Documents related to software architecture                   |
