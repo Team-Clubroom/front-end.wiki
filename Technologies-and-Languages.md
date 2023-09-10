@@ -1,1 +1,0 @@
-This page is for web technologies being used, or languages and frameworks being used.
