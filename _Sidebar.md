@@ -2,3 +2,4 @@
 * [Team](https://github.com/Team-Clubroom/front-end/wiki/Team)
 * [Onboarding](https://github.com/Team-Clubroom/front-end/wiki/Onboarding)
 * [Development Process](https://github.com/Team-Clubroom/front-end/wiki/Development-Process)
+* [Architecture](https://github.com/Team-Clubroom/front-end/wiki/Architecture)
