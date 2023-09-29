@@ -18,6 +18,3 @@
 
 * [Task Issue Standards](https://github.com/Team-Clubroom/front-end/wiki/Task-Issue-Standards)
 
-### Sprint Metrics
-
-* 
