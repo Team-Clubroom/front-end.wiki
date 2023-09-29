@@ -22,7 +22,7 @@ Creates an entry in the `users` table and sets the `access_permissions` field to
 
 ## Data routes
 
-/employers ['GET']
+/employers ['GET'] @private
 ------------------
 `Request: {}`
 
