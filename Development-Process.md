@@ -19,7 +19,7 @@ All branches must be named using the following conventions :
   - create feature branch : `git checkout -b feature/theme`
   - Develop the specified requirements
   - commit and Push the code
-  - Raise a Pull request when the code meets the **[PR Checklist](https://github.com/Team-Clubroom/front-end/wiki/Code-Review-Process)**
+  - Raise a Pull request when the code meets the **[PR Checklist](https://github.com/Team-Clubroom/front-end/wiki/Code-Review-Process#pr-checklist)**
   - Ask one of the team members for the review
   - Address the required review comments
   - After the review squash-merge the PR
