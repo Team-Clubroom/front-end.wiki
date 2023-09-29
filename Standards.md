@@ -1,5 +1,3 @@
-## Standards
-
 ### Naming Conventions
 
 * [Frontend Naming Conventions](https://github.com/Team-Clubroom/front-end/wiki/Naming-Conventions#frontend-naming-conventions)
