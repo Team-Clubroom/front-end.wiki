@@ -5,4 +5,5 @@
 * [Architecture & Database](https://github.com/Team-Clubroom/front-end/wiki/Architecture-&-Database)
 * [Code Review Process](https://github.com/Team-Clubroom/front-end/wiki/Code-Review-Process)
 * [Standards](https://github.com/Team-Clubroom/front-end/wiki/Standards)
+* [API Documentation](https://github.com/Team-Clubroom/front-end/wiki/API-Documentation)
 * [Release & Deployment](https://github.com/Team-Clubroom/front-end/wiki/Release-&-Deployment)
