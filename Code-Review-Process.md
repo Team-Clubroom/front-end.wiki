@@ -1,3 +1,7 @@
+# Reviewing a PR
+
+{Placeholder for steps}
+
 # PR Checklist
 
 * Code is completed as per the requirements. It should meet the acceptance criteria.
