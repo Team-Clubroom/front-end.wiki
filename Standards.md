@@ -8,7 +8,7 @@
 
 ### Comments and Code
 
-* Comments
+* [Comment Standards](https://github.com/Team-Clubroom/front-end/wiki/Comment-Standards)
 
 * [Code Standards](https://github.com/Team-Clubroom/front-end/wiki/Code-Standards)
 
