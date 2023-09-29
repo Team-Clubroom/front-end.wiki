@@ -1,29 +1,29 @@
 # Table of Contents
 
-* [React - Type-Definitions Cheatsheet](https://github.com/Team-Clubroom/front-end/wiki/Code-Standards#react---type-definitions-cheatsheet)
+1. [React - Type-Definitions Cheatsheet](#react---type-definitions-cheatsheet)
 
-* [React - Typing Patterns](https://github.com/Team-Clubroom/front-end/wiki/Code-Standards#react---typing-patterns) 
+2. [React - Typing Patterns](#react---typing-patterns) 
 > <details><summary><i>Click to expand Subheadings</i></summary><ul>
-> <li>Function Components</li>
-> <li>Class Components</li>
-> <li>Generic Components</li>
-> <li>Render Props</li>
-> <li>Higher-Order Components</li>
-> <li>Redux Connected Components</li>
-> <li>Context</li>
-> <li>Hooks</li>
+> <li><a href="#function-components">Function Components</a></li>
+> <li><a href="#class-components">Class Components</a></li>
+> <li><a href="#generic-components">Generic Components</a></li>
+> <li><a href="#render-props">Render Props</a></li>
+> <li><a href="#higher-order-components">Higher-Order Components</a></li>
+> <li><a href="#redux-connected-components">Redux Connected Components</a></li>
+> <li><a href="#context">Context</a></li>
+> <li><a href="#hooks">Hooks</a></li>
 > </ul></details>
 
-* [Redux - Typing Patterns](https://github.com/Team-Clubroom/front-end/wiki/Code-Standards#redux---typing-patterns)
+3. [Redux - Typing Patterns](#redux---typing-patterns)
 > <details><summary><i>Click to expand Subheadings</i></summary><ul>
-> <li>Store Configuration</li>
-> <li>Action Creators</li>
-> <li>Reducers</li>
-> <li>Selectors with `reselect`</li>
-> <li>Connect with `react-redux`</li>
+> <li><a href="#store-configurations">Store Configuration</a></li>
+> <li><a href="#action-creators">Action Creators</a></li>
+> <li><a href="#reducers">Reducers</a></li>
+> <li><a href="#selectors-with-reselect">Selectors with <i>`reselect`</i></a></li>
+> <li><a href="#connect-with-react-redux">Connect with <i>`react-redux`</i></a></li>
 > </ul></details>
 
-* [General Tips](https://github.com/Team-Clubroom/front-end/wiki/Code-Standards#general-tips)
+4. [General Tips](#general-tips)
 
 ***
 
@@ -107,7 +107,7 @@ const handleChange = (ev: React.MouseEvent<HTMLDivElement>) => { ... }
 
 # React - Typing Patterns
 
-## Function Components - FC
+## Function Components
 
 #### - FC counter
 
@@ -1028,6 +1028,8 @@ export default store;
 
 ```
 
+[⇧ back to top](#table-of-contents)
+
 ---
 
 ## Action Creators
@@ -1086,9 +1088,6 @@ store.dispatch(counter.add(1)); // OK
 ---
 
 ## Reducers
-
-
-[⇧ back to top](#table-of-contents)
 
 ### Typing reducer
 
@@ -1188,10 +1187,6 @@ export default combineReducers({
 
 [⇧ back to top](#table-of-contents)
 
-
-
-[⇧ back to top](#table-of-contents)
-
 ---
 
 ## Selectors with `reselect`
@@ -1272,6 +1267,8 @@ const mapDispatchToProps = (dispatch: Dispatch<MyTypes.RootAction>) =>
   }, dispatch);
 
 ```
+
+[⇧ back to top](#table-of-contents)
 
 ***
 
