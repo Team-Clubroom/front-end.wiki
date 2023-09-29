@@ -1,13 +1,23 @@
-# Standards
+## Standards
 
-## Naming Conventions
+### Naming Conventions
 
-{ Write Naming Conventions }
+* [Frontend Naming Conventions](https://github.com/Team-Clubroom/front-end/wiki/Naming-Conventions#frontend-naming-conventions)
 
-## Task / Issue Standards
+* [Backend Naming Conventions](https://github.com/Team-Clubroom/front-end/wiki/Naming-Conventions#backend-naming-conventions)
 
-{ Write Task / Issue Standards }
+### Comments and Code
 
-## Sprint Metrics
+* Comments
 
-{ Write Sprint Metrics }
+* [Code Standards](https://github.com/Team-Clubroom/front-end/wiki/Code-Standards)
+
+### Task / Bug Standards
+
+* Bug
+
+* Task
+
+### Sprint Metrics
+
+* 
