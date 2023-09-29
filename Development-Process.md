@@ -1,5 +1,3 @@
-# Development Process
-
 The application is developed using modified Feature model. Developers cannot commit to **develop** branch.  All features are developed in feature branches. A feature can then be merged into develop using Pull/merge request. Once a sprint is finished, **develop** branch will be merged into **main** branch.
 
 All branches must be named using the following conventions :
