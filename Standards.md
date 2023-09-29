@@ -14,9 +14,9 @@
 
 ### Task / Bug Standards
 
-* Bug
+* [Bug Issue Standards](https://github.com/Team-Clubroom/front-end/wiki/Bug-Issue-Standards)
 
-* Task
+* [Task Issue Standards](https://github.com/Team-Clubroom/front-end/wiki/Task-Issue-Standards)
 
 ### Sprint Metrics
 
