@@ -1,8 +1,8 @@
 # Table of Contents
 
-* React - Type-Definitions Cheatsheet
+* [React - Type-Definitions Cheatsheet](https://github.com/Team-Clubroom/front-end/wiki/Code-Standards#react---type-definitions-cheatsheet)
 
-* React - Typing Patterns 
+* [React - Typing Patterns](https://github.com/Team-Clubroom/front-end/wiki/Code-Standards#react---typing-patterns) 
 > <details><summary><i>Click to expand Subheadings</i></summary><ul>
 > <li>Function Components</li>
 > <li>Class Components</li>
@@ -14,7 +14,7 @@
 > <li>Hooks</li>
 > </ul></details>
 
-* Redux - Typing Patterns
+* [Redux - Typing Patterns](https://github.com/Team-Clubroom/front-end/wiki/Code-Standards#redux---typing-patterns)
 > <details><summary><i>Click to expand Subheadings</i></summary><ul>
 > <li>Store Configuration</li>
 > <li>Action Creators</li>
@@ -23,7 +23,7 @@
 > <li>Connect with `react-redux`</li>
 > </ul></details>
 
-* General Tips
+* [General Tips](https://github.com/Team-Clubroom/front-end/wiki/Code-Standards#general-tips)
 
 ***
 
