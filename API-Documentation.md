@@ -1,12 +1,12 @@
-## Login and Registeration
+## Login and Registration
 
 /register ['POST']
 ------------------
-`Request: { name, email, password }`
+`Request: { user_first_name, user_last_name, email, password }`
 
 `Response: { message: string }`
 
-Creates an entry in the `users` table and sets the `access_permissions` field to `null` indicating the account hasn't been verified yet
+Request's `email` is checked against records in `db.users`. If no matching `email` is found, new record in `db.users` is created with `access_permissions` = `Null` and `pending_registr_expiry_datetime` equal to the current date-time plus 72 hours. Also, an email is sent with a JWT which expires as of the `pending_registr_expiry_datetime`. If matching `email` is found in `db.users` with `access_permissions` = `Null`, then an email is sent with an updated JWT, and the `pending_registr_expiry_datetime` is updated in `db.users`. If matching `email` is found in `db.users` with `access_permissions` not `Null`, then a response is issued indicating that the request's `email` is already associated with a validated account.
 
 /login ['POST']
 ------------------
