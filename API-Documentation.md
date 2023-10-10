@@ -33,3 +33,14 @@ Given a valid JWT token as a URL query parameter, the `access_permissions` field
 `Response: { id: string; name: string; }[]`
 
 Returns a list of employers
+
+## Email service
+
+google_script_url
+-----------------
+`Request: {first_name: string; email: string; verification_url: string}`
+
+`Response: {}`
+
+Sends an HTML template email with a verification url. Consult admin for actual `google_script_url` value
+
