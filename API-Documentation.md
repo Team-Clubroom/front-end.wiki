@@ -38,9 +38,9 @@ Returns a list of employers
 
 google_script_url
 -----------------
-`Request: {first_name: string; email: string; verification_url: string}`
+`Request: {first_name: string; email: string; verification_url: string; admin_token: string}`
 
 `Response: {}`
 
-Sends an HTML template email with a verification url. Consult admin for actual `google_script_url` value
+Sends an HTML template email with a verification url. Consult admin for actual `google_script_url` value as well as `admin_token` value
 
