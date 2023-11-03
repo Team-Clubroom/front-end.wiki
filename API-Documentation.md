@@ -28,9 +28,25 @@ Given a valid JWT token as a URL query parameter, the `access_permissions` field
 
 /employers ['GET'] @private
 ------------------
-`Request: {}`
-
-`Response: { id: string; name: string; }[]`
+```
+Request: {}
+```
+```
+Response: { 
+   data: {
+      id: string;
+      name: string;
+      previousName: string;
+      foundedDate: string;
+      dissolvedDate: string;
+      bankruptcyDate: string;
+      status: string;
+      legalStatus: string;
+      nameChangeReason: string;
+   }, 
+   message: "n employers fetched"
+}[]
+```
 
 Returns a list of employers
 
