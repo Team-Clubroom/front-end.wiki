@@ -32,20 +32,29 @@ Given a valid JWT token as a URL query parameter, the `access_permissions` field
 Request: {}
 ```
 ```
-Response: { 
-   data: {
-      id: string;
-      name: string;
-      previousName: string;
-      foundedDate: string;
-      dissolvedDate: string;
-      bankruptcyDate: string;
-      status: string;
-      legalStatus: string;
-      nameChangeReason: string;
-   }, 
+Response: 
+{
+   data: [
+      {
+          id: string;
+          name: string;
+          address: {
+              line1: string;
+              line2: string;
+              city: string;
+              state: string;
+              zipCode: string;
+          };
+          foundedDate: string;
+          dissolvedDate: string;
+          bankruptcyDate: string;
+          industrySectorCode: number;
+          status: string;
+          legalStatus: string;
+      }
+   ],
    message: "n employers fetched"
-}[]
+}
 ```
 
 Returns a list of employers
