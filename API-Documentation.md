@@ -59,6 +59,47 @@ Response:
 
 Returns a list of employers
 
+/employers-graph ['POST']
+------------------
+```
+Request: { employer_name }
+```
+```
+Response:
+{
+    employers: [
+        {
+            employer_name: string;
+            employer_addr_city: string;
+            employer_founded_date; string;
+            employer_industry_sector_code: int;
+            employer_status; string;
+        },
+        {
+            employer_name: string;
+            employer_addr_city: string;
+            employer_founded_date; string;
+            employer_industry_sector_code: int;
+            employer_status; string;
+        },
+        (...)
+    ],
+    mapping: [
+        {
+            parent_node: string;
+            child_node: string;
+        },
+        {
+            parent_node: string;
+            child_node: string;
+        },
+        (...)
+    ],
+}
+```
+
+Returns a tree which includes the searched employer.
+
 ## Email service
 
 google_script_url
