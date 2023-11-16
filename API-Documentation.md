@@ -59,7 +59,7 @@ Response:
 
 Returns a list of employers
 
-/employers-graph ['POST']
+/employers-graph ['POST'] @private
 ------------------
 ```
 Request: { employer_name }
