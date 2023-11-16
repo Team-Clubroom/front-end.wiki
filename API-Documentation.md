@@ -67,34 +67,15 @@ Request: { employer_name }
 ```
 Response:
 {
-    employers: [
+    data: [
         {
-            employer_name: string;
-            employer_addr_city: string;
-            employer_founded_date; string;
-            employer_industry_sector_code: int;
-            employer_status; string;
-        },
-        {
-            employer_name: string;
-            employer_addr_city: string;
-            employer_founded_date; string;
-            employer_industry_sector_code: int;
-            employer_status; string;
+            parent_node: number;
+            child_node: number;
+            relation_type: "Merger" | "Split" | "Subsidiary"
         },
         (...)
     ],
-    mapping: [
-        {
-            parent_node: string;
-            child_node: string;
-        },
-        {
-            parent_node: string;
-            child_node: string;
-        },
-        (...)
-    ],
+    message: "Employer graph fetched successfully"
 }
 ```
 
